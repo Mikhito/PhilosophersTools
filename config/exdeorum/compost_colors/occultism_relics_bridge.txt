@@ -1,0 +1,14 @@
+// Compost colors for occultism_relics_bridge. You may add your own colors, change existing ones, or remove colors that aren't needed.
+relic_part, #ac8c55
+unawakened_artifact_aquarius, #7d785c
+unawakened_artifact_aries, #84754b
+unawakened_artifact_cancer, #7c7855
+unawakened_artifact_capricorn, #8e7f52
+unawakened_artifact_gemini, #8a805a
+unawakened_artifact_leo, #7a7558
+unawakened_artifact_libra, #866f3d
+unawakened_artifact_pisces, #8c7a4d
+unawakened_artifact_sagittarius, #83734d
+unawakened_artifact_scorpio, #846f40
+unawakened_artifact_taurus, #837a57
+unawakened_artifact_virgo, #8e8054

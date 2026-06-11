@@ -1,0 +1,13 @@
+name = "Attract to Sound ([NEO]Forge/Fabric): Realistic mob hearing & stealth AI."
+filename = "forge_soundattract_1.20.1-6.3.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "397a5e4878589a2437e36305d89de3f661886aa2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8219424
+project-id = 1213051

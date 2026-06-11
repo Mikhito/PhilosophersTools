@@ -1,0 +1,13 @@
+name = "Easy Auto Cycler"
+filename = "easyautocycler-forge-1.20.1-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2f5b3827e012daf86ae3e9e4413efb413b3306dd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7935756
+project-id = 1242344

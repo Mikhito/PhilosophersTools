@@ -1,0 +1,13 @@
+name = "Apothic Equipment"
+filename = "apothic_equipment-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2dfee32b187044d97fbfbc0c24a814751f67e9fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6102839
+project-id = 1182801

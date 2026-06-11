@@ -1,0 +1,13 @@
+name = "Runic Tome"
+filename = "runictome-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4bbd7d422506ebe5af470c9c245bcc76be504809"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7952670
+project-id = 1515114

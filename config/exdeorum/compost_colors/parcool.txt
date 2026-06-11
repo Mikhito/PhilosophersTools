@@ -1,0 +1,3 @@
+// Compost colors for parcool. You may add your own colors, change existing ones, or remove colors that aren't needed.
+parcool_guide, #c8ddff
+zipline_rope, #dcdcdc

@@ -1,0 +1,31 @@
+{
+  "config_version": "2.0.25",
+  "config_datetime": "2026-05-27_02-28-09",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": true,
+    "enable_global_spacing_and_separation_modifier": false,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structure_namespaces": [],
+  "structures": [],
+  "structure_sets": [
+    {
+      "spacing": 68,
+      "separation": 16,
+      "name": "minecraft:villages",
+      "is_disabled": false,
+      "salt": 1879003020,
+      "frequency": 0.5,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:village_snowy": 1,
+        "minecraft:village_plains": 1,
+        "minecraft:village_taiga": 1,
+        "minecraft:village_savanna": 1,
+        "minecraft:village_desert": 1
+      }
+    }
+  ],
+  "structure_template_pools": []
+}

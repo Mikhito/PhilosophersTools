@@ -1,0 +1,13 @@
+name = "HutosLib"
+filename = "hutoslib-6.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "22b16e09386f70cfc898fa1118b973a878c259b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6219738
+project-id = 478643

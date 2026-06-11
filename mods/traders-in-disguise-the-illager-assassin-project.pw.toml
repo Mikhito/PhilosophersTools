@@ -1,0 +1,13 @@
+name = "Traders in Disguise - The Illager Assassin Project"
+filename = "tradersindisguise-1.7-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae1003be29a43a9455e86acb15faf0a86710aa6c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5363047
+project-id = 947359

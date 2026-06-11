@@ -1,0 +1,13 @@
+name = "Visible Ores"
+filename = "VisibleOres2.10.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "717ba5a686c70ce3c589fa7d4ebcffac3ac1be22"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4628350
+project-id = 422825

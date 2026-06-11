@@ -1,0 +1,13 @@
+name = "Zombified Player - Kill Your Inner Zombie"
+filename = "ZombifiedPlayer-1.4.0-Forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2408faa2a48cb3bc69bcaf25cafbeb722a7d8eed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7758489
+project-id = 1075264

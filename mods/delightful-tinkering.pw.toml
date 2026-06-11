@@ -1,0 +1,13 @@
+name = "Delightful Tinkering"
+filename = "Delightful-Tinkering-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89e49d6490776378d926cb8dbae527c6e41f1982"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7284756
+project-id = 1391595

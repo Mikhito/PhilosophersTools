@@ -1,0 +1,13 @@
+name = "Unusual End - Tinkering Additions"
+filename = "unusualendconstruct.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e16b1d6265215f15d6abc61498c28aee8a08a82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6602925
+project-id = 1277007

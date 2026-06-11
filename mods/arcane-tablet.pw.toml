@@ -1,0 +1,13 @@
+name = "Arcane Tablet"
+filename = "projex-1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "204199ad54fee8ba63e888d011a289ff9414a0da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5820703
+project-id = 940895

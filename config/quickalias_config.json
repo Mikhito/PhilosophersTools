@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "settings": {
+    "showSettingsButton": true,
+    "showShortcutButton": true,
+    "useFlatStyle": true
+  },
+  "aliases": []
+}

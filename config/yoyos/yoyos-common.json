@@ -1,0 +1,116 @@
+{
+  "wooden": {
+    "weight": 2.2,
+    "length": 6.0,
+    "duration": 100,
+    "damage": 3.0
+  },
+  "stone": {
+    "weight": 4.0,
+    "length": 7.0,
+    "duration": 200,
+    "damage": 4.0
+  },
+  "copper": {
+    "weight": 4.5,
+    "length": 7.5,
+    "duration": 250,
+    "damage": 4.5
+  },
+  "iron": {
+    "weight": 5.0,
+    "length": 8.0,
+    "duration": 300,
+    "damage": 5.0
+  },
+  "gold": {
+    "weight": 6.5,
+    "length": 11.0,
+    "duration": 450,
+    "damage": 4.5
+  },
+  "diamond": {
+    "weight": 4.0,
+    "length": 9.0,
+    "duration": 500,
+    "damage": 6.0
+  },
+  "netherite": {
+    "weight": 6.2,
+    "length": 10.0,
+    "duration": 600,
+    "damage": 7.0
+  },
+  "creative": {
+    "weight": 0.9,
+    "length": 24.0,
+    "duration": -1,
+    "damage": 256.0
+  },
+  "amethyst_bronze": {
+    "weight": 5.0,
+    "length": 8.0,
+    "duration": 300,
+    "damage": 5.5
+  },
+  "cobalt": {
+    "weight": 4.5,
+    "length": 10.0,
+    "duration": 400,
+    "damage": 6.0
+  },
+  "hepatizon": {
+    "weight": 5.0,
+    "length": 10.0,
+    "duration": 500,
+    "damage": 7.0
+  },
+  "manyullyn": {
+    "weight": 6.0,
+    "length": 11.0,
+    "duration": 600,
+    "damage": 7.5
+  },
+  "pigiron": {
+    "weight": 4.5,
+    "length": 8.0,
+    "duration": 250,
+    "damage": 5.5
+  },
+  "queens_slime": {
+    "weight": 6.0,
+    "length": 11.0,
+    "duration": 500,
+    "damage": 7.0
+  },
+  "rose_gold": {
+    "weight": 5.5,
+    "length": 10.0,
+    "duration": 500,
+    "damage": 5.0
+  },
+  "slimesteel": {
+    "weight": 5.5,
+    "length": 9.0,
+    "duration": 350,
+    "damage": 6.0
+  },
+  "andesite_alloy": {
+    "weight": 4.5,
+    "length": 7.5,
+    "duration": 250,
+    "damage": 4.5
+  },
+  "zinc": {
+    "weight": 5.0,
+    "length": 8.0,
+    "duration": 300,
+    "damage": 5.0
+  },
+  "brass": {
+    "weight": 5.0,
+    "length": 9.0,
+    "duration": 400,
+    "damage": 5.5
+  }
+}

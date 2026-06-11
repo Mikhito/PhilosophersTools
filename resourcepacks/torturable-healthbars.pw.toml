@@ -1,0 +1,13 @@
+name = "Torturable Healthbars"
+filename = "§bTorturable Healthbars 2.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e8fb498a0a572e7d61085d64edab868c6b005c86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5587291
+project-id = 1075724

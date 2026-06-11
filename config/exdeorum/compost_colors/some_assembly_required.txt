@@ -1,0 +1,15 @@
+// Compost colors for some_assembly_required. You may add your own colors, change existing ones, or remove colors that aren't needed.
+apple_slices, #bfa755
+bread_slice, #f1c57c
+burger_bun, #c39e6f
+burger_bun_bottom, #f7a84e
+burger_bun_top, #f89e3a
+chopped_beetroot, #5b3eac
+chopped_carrot, #ff981f
+chopped_golden_carrot, #d3b97f
+enchanted_golden_apple_slices, #cac558
+golden_apple_slices, #cac558
+sliced_onion, #64a051
+spread, #ffffff
+toasted_bread_slice, #ca8334
+tomato_slices, #af7573

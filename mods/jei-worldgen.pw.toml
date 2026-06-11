@@ -1,0 +1,13 @@
+name = "JEI WorldGen - Just Enough Items Addon"
+filename = "jeiworldgen-forge-1.20.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e0c4d608e664e65c3ded6be9f042e11c6fb11678"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8175219
+project-id = 1509527

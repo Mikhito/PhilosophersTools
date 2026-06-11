@@ -1,0 +1,982 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "0"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "1"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "1"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "2"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "2"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "3"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "3"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "4"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "4"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "5"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "5"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "6"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "6"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "7"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "7"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "8"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "8"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "9"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "9"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "10"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "10"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "11"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "11"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "12"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "12"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "13"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "13"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "14"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "14"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "15"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "15"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "16"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "16"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "17"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "17"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "18"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "18"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "19"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "19"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "20"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "20"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "21"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "21"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "22"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "22"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "23"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "23"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "24"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "24"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "25"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "25"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "26"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "26"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "27"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "27"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "28"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "28"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "29"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "29"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "30"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "30"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "31"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "31"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "32"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "32"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "33"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "33"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "34"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "34"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "35"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "35"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "36"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "36"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "37"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "37"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "38"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "38"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "39"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "39"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "40"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "40"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "41"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "41"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "42"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "42"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "43"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "43"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "44"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "44"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "45"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "45"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "46"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "46"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "47"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "47"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "48"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "48"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "49"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "49"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "50"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "50"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "51"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "51"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "52"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "52"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "53"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "53"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "54"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "54"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "55"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "55"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "56"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "56"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "57"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "57"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "58"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "58"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "59"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "59"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"fuse": "60"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"fuse": "60"
+		},
+		"Name": "dungeonnowloading:explosive_barrel"
+	}
+]

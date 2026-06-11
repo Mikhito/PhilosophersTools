@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "item": "mob_grinding_utils:saw_upgrade_looting",
+      "emc": 48000
+    },
+    {
+      "item": "mob_grinding_utils:xp_solidifier_upgrade",
+      "emc": 20000
+    },
+    {
+      "item": "mob_grinding_utils:spawner_upgrade_height",
+      "emc": 10000
+    },
+    {
+      "item": "mob_grinding_utils:spawner_upgrade_width",
+      "emc": 10000
+    },
+    {
+      "item": "minecraft:white_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:orange_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:yellow_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:lime_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:green_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:cyan_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:light_blue_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:blue_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:purple_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:magenta_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:pink_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:light_gray_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:gray_dye",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:black_dye",
+      "emc": 1
+    },
+    {
+      "item": "apotheosis:warden_tendril",
+      "emc": 100000
+    }
+  ]
+}

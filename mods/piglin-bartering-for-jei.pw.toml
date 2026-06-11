@@ -1,0 +1,13 @@
+name = "Piglin Bartering for JEI"
+filename = "piglin_barter_jei-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9c7ec7f8caf76639ecf2ca72e87458ba86e8d79"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7633091
+project-id = 1463791

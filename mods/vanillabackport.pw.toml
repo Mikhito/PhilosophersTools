@@ -1,0 +1,13 @@
+name = "Vanilla Backport"
+filename = "VanillaBackport-forge-1.20.1-1.1.7.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c91dc2ef270c09b622b77cb891da72a692bc5e83"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8214951
+project-id = 417430

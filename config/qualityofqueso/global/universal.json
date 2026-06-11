@@ -1,0 +1,12 @@
+{
+  "main": {
+    "menu_button": "EVERYWHERE",
+    "multi_server_configs": false,
+    "blacklisted_servers": []
+  },
+  "functions": {
+    "apply_fog": true,
+    "apply_fov_effects": true,
+    "apply_red_armor_tint": true
+  }
+}

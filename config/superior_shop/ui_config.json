@@ -1,0 +1,27 @@
+{
+  "uiMode": "MODERN",
+  "appearance": {
+    "mainColor": "obsidian",
+    "accentColor": "#3D9CDE",
+    "selectionColor": "cerulean",
+    "surfaceColor": "#22272E",
+    "panelColor": "obsidian",
+    "controlColor": "#3F5573",
+    "frameColor": "#587090",
+    "textColor": "#F8FAFD"
+  },
+  "effects": {
+    "profile": "PREMIUM",
+    "hoverParticles": true
+  },
+  "layout": {
+    "density": "BALANCED"
+  },
+  "performance": {
+    "catalogPerformanceMode": false
+  },
+  "accessibility": {
+    "reducedEffects": false,
+    "highContrast": false
+  }
+}

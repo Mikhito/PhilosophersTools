@@ -1,0 +1,13 @@
+name = "Bonfires"
+filename = "Bonfires-1.20.1-1.2.20d-5d9820a.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f13e24deac18c905074d0674e28aefaafb4d94eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7207898
+project-id = 255347

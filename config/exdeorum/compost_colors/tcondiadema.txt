@@ -1,0 +1,13 @@
+// Compost colors for tcondiadema. You may add your own colors, change existing ones, or remove colors that aren't needed.
+aura_forma, #fff0cf
+broken_sacred_relic, #ffffff
+crown_of_thorns, #ff9151
+enderdragon_heart, #3a043a
+forma, #fcff58
+morphics, #2a64ff
+neural_sensors, #431f1f
+neuron, #5f1f1f
+orokin_cell, #bba85c
+poop, #865f15
+sacred_relic, #ffffff
+warden_heart, #86cfc8

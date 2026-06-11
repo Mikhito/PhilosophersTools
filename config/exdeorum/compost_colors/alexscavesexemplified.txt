@@ -1,0 +1,4 @@
+// Compost colors for alexscavesexemplified. You may add your own colors, change existing ones, or remove colors that aren't needed.
+dino_eggs, #ffedcf
+ice_cream_cone, #ffffff
+metal_cauldron, #d4d4dc

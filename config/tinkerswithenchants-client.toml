@@ -1,0 +1,7 @@
+
+#Tinkers with Enchants client configuration
+[rendering]
+	#Whether enchanted Tinkers' Construct items show the enchantment glint (shimmer).
+	#Requires rejoining the world to take effect.
+	showGlint = true
+

@@ -1,0 +1,13 @@
+name = "Weather Refined"
+filename = "WeatherRefind-forge-1.20.x-v1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e4803ad201d33474aa1930e604bfc8ce255a6554"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7984631
+project-id = 1500089

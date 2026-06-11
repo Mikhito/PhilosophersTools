@@ -1,0 +1,16 @@
+name = "Modded Swords x Punchy!"
+filename = "Modded Swords x Punchy! 1.2.5.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bbc1d422966163b71dd4042f7f76d78c6640279f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7752643
+project-id = 1460857
+
+[option]
+optional = true

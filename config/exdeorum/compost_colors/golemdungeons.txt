@@ -1,0 +1,13 @@
+// Compost colors for golemdungeons. You may add your own colors, change existing ones, or remove colors that aren't needed.
+eye_of_ancient_factory, #9d9773
+eye_of_crimson_factory, #c68641
+eye_of_sculk_factory, #30a2b1
+flame_core, #ffca62
+hostile_summon_wand, #666e96
+medal_of_conqueror, #a198d3
+reforge_upgrade, #a28a6c
+resistance_upgrade, #868aa7
+samurai_golem_chestplate, #9aaeaf
+samurai_golem_helmet, #93a2ac
+samurai_golem_shinguard, #aebbcc
+trial_medal, #8d80c2

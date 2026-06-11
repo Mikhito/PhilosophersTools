@@ -1,0 +1,10 @@
+// Compost colors for tcompat. You may add your own colors, change existing ones, or remove colors that aren't needed.
+draculite_ingot, #972529
+draculite_nugget, #b62323
+fire_dragonsteel_nugget, #906684
+ice_dragonsteel_nugget, #a2cae6
+lightning_dragonsteel_nugget, #aa84fe
+lightnum_ingot, #4676b2
+lightnum_nugget, #5287c9
+stormforged_steel_ingot, #9aaabb
+stormforged_steel_nugget, #afbecc

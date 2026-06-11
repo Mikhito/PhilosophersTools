@@ -1,0 +1,13 @@
+name = "Curio Slot"
+filename = "CurioSlot.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "874e808c2fbfe95b03c2f92f411e588e3e0d673f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5870133
+project-id = 1085475

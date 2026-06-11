@@ -1,0 +1,3 @@
+// Compost colors for tinkerscentrifuge. You may add your own colors, change existing ones, or remove colors that aren't needed.
+rosa_iron_ingot, #fff784
+rosa_iron_nugget, #ffe675

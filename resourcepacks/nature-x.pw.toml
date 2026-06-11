@@ -1,0 +1,13 @@
+name = "Nature X Resource Pack"
+filename = "Nature X - 12.2 [1.20.1].zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8f571873f9a9690e9e43e6ac484f78205cbe5c0a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6133206
+project-id = 461745

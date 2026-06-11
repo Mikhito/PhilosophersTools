@@ -1,0 +1,6 @@
+// Compost colors for dragonsteel. You may add your own colors, change existing ones, or remove colors that aren't needed.
+dragon_smithing_template, #464646
+dragon_smithing_template_fire, #6e4d3e
+dragon_smithing_template_ice, #40656e
+dragon_smithing_template_lightning, #5c3a6e
+dragonsteel_ingot, #bcbcbc

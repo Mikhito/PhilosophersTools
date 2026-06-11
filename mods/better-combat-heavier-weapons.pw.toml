@@ -1,0 +1,13 @@
+name = "Better Combat - Heavier Weapons"
+filename = "heavier_weapons-1.20.1-Forge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "951d4eef5be1fc70d80ef1c9b787110b8f61fb5f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7768462
+project-id = 1487841

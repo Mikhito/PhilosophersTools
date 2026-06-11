@@ -1,0 +1,13 @@
+name = "JEI_Commands"
+filename = "jei_commands-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f913bfbe089651b185ec95b7330f6cd4563d268b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7747971
+project-id = 1484423

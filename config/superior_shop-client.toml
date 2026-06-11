@@ -1,0 +1,26 @@
+
+[ui]
+	#All colors accept: 0xAARRGGBB, #AARRGGBB, or a decimal int. RGB-only fields accept 0xRRGGBB/#RRGGBB.
+	rootBg = "0xB712161E"
+	rootInnerBg = "0xD81A1F28"
+	panelBg = "0xD61A1F28"
+	panelInnerBg = "0xD7222934"
+	rowBg = "0xD5202530"
+	rowBgAlt = "0xD6282F3B"
+	borderDim = "0xFF2D3644"
+	borderMed = "0xFF3A4657"
+	borderActive = "0xFF4A9EFF"
+	accentRgb = "0x4A9EFF"
+	textPrimary = "0xEDEDED"
+	textSecondary = "0xB8C2CF"
+	textMuted = "0x97A3B2"
+	textSale = "0xF5D74B"
+
+[hoverParticles]
+	enabled = true
+	primaryRgb = "0x4A9EFF"
+	secondaryRgb = "0xEBF5FF"
+	#Probability that a spawned particle uses the secondary color instead of the primary.
+	#Range: 0.0 ~ 1.0
+	secondaryChance = 0.28
+

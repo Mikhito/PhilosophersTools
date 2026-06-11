@@ -1,0 +1,26 @@
+// Compost colors for morerelics. You may add your own colors, change existing ones, or remove colors that aren't needed.
+axolotl_cream, #cfa2d0
+biojoint, #7d9096
+bionic_eye, #576472
+crown_of_the_legend, #ca7841
+depleted_spool, #625f64
+eject_button, #ffcf14
+epoch_apple, #d9b9e0
+gravitum_glove, #502d44
+gravitum_strider, #726272
+guts_orb, #e172bc
+king_crimson, #dc5251
+made_in_heaven, #c5d9e7
+mass_gauntlet, #585e69
+opal_necklace, #9a9ea2
+sentient_rust, #c8725a
+shieldweave_cape, #6b7384
+slumbering_amulet, #d37829
+thermoseismic_heart, #846c41
+twin_fangs, #5a545e
+tyrant_mask, #ffa266
+vertebrax, #528451
+weavers_spool, #aabcd4
+whims_of_fate, #ff974e
+whispering_amulett, #fff1d6
+wonder_of_u, #f4a1c0

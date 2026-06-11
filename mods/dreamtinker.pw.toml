@@ -1,0 +1,13 @@
+name = "Dreamtinker"
+filename = "dreamtinker-2.2.6.4-1.20.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0412b255b4ca6acafb9f5d3c1e54740936eec8c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8212964
+project-id = 1231784

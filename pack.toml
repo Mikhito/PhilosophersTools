@@ -1,0 +1,11 @@
+name = "Philosopher's Tools"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4086a96dc5ec3c261feb5dc2b07d09d1676ea906e87ba9e9de734f216a0e1096"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"

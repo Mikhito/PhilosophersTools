@@ -1,0 +1,6 @@
+// Compost colors for hoths_projecte_utilities. You may add your own colors, change existing ones, or remove colors that aren't needed.
+emc_bottle, #d4b2c5
+tier_1_batch_transmuter, #ffcfd4
+tier_2_batch_transmuter, #f1beae
+tier_3_batch_transmuter, #f2e6ca
+tier_4_batch_transmuter, #ead2cd

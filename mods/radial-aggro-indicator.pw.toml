@@ -1,0 +1,13 @@
+name = "Radial Aggro Indicator"
+filename = "RadialAggroIndicator-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "87407d259302acbf38879028f8be21cac8a75cfe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7667222
+project-id = 1469201

@@ -1,0 +1,13 @@
+name = "Crafts for ProjectE"
+filename = "crafts-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bdcbb10ce6f181f12b90883dc166cbb17b3eb99e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5205243
+project-id = 991311

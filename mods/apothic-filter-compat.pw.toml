@@ -1,0 +1,13 @@
+name = "Apothic Filter Compat"
+filename = "apothic_filter_compat-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2c31d331ef14e1434e2eeda725ce8cb11bcf31be"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8014236
+project-id = 1529514

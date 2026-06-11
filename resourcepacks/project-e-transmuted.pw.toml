@@ -1,0 +1,13 @@
+name = "Project E - Transmuted"
+filename = "§6§lProject E - Transmuted§7.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c1d9e0751877a6de34a221469487aa9f0e02feb6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6232249
+project-id = 1207909

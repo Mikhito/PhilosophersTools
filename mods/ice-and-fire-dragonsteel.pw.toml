@@ -1,0 +1,13 @@
+name = "Ice and Fire: Dragonsteel"
+filename = "dragonsteel-0.81.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5989fa2f9b5a67157912564379d7cad0f453d2ab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7765548
+project-id = 1282569

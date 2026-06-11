@@ -1,0 +1,13 @@
+name = "Occultism Relics Bridge by Karl Karlmann"
+filename = "occultism_relics_bridge_by_KarlKarlmann_Forge_1.20.1_ver_1.0.2r.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2280f75fdda115b5e0d03384123ef66748a36017"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8180926
+project-id = 1535468

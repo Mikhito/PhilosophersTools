@@ -1,0 +1,13 @@
+name = "Unusual Delight (Hostile Delight)"
+filename = "unusual_delight-4.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fea5b0821d3393c175e277d9198d67c653ea52b9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8148744
+project-id = 896557

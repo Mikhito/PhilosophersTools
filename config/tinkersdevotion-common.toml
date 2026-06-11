@@ -1,0 +1,36 @@
+#Disable crafting (via Mantle) of vanilla tools, armor, ranged weapons, shields, fishing rods, flint & steel, shears, brush, and netherite smithing.
+#Catches modded recipes producing those items too.
+#
+#!! TAKES EFFECT ON FULL GAME RESTART ONLY !!
+disableVanillaCrafting = true
+#Required match ratio for tool part materials (head ALWAYS must match the tier).
+#0.0 = head only (default). 0.5 = at least 50% of parts must match. 1.0 = every part must match.
+#Range: 0.0 ~ 1.0
+partsMatchThreshold = 0.0
+#Chance (0.0-1.0) that a randomly added modifier levels up an existing one instead of adding a new one.
+#Range: 0.0 ~ 1.0
+levelUpChance = 0.65
+#How strongly specialist modifiers (e.g. sharpness on swords) are favored over generalists.
+#Default 1.5 makes specialists ~8x more likely than universals. Higher = more specialist.
+#Range: 0.0 ~ 5.0
+modifierWeightFalloff = 1.5
+#Per-part chance of picking a material from any tier (capped by maxLootVarianceTier).
+#Default 0.10 gives roughly 80% canonical / 10% same-tier random / 10% any-tier random.
+#Range: 0.0 ~ 1.0
+lootVarianceChance = 0.1
+#Hard cap on material tier for single-tier loot variance.
+#0=wood, 1=stone, 2=iron, 3=diamond, 4=netherite. Default 3 prevents netherite-tier on random loot.
+#Range: 0 ~ 4
+maxLootVarianceTier = 3
+#Replace vanilla tools/armor/ranged in chests, fishing, and other loot tables with TC equivalents.
+replaceLootTableItems = true
+#Replace vanilla tools/armor on mob spawn equipment with TC equivalents.
+#Mobs hold TC tools and drop them naturally on death.
+replaceMobEquipment = true
+#Required for mobs to actually use TC bows and crossbows.
+#Toggle independently from replaceMobEquipment for debugging.
+replaceMobRangedAI = true
+#Replace vanilla tools/armor/ranged/shields/fishing rods/flint and steel in villager and wandering-trader trade outputs.
+#Each villager keeps its rolled trade across save/load. Trade INPUTS are not replaced.
+replaceVillagerTrades = true
+

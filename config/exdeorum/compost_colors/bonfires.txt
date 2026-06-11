@@ -1,0 +1,12 @@
+// Compost colors for bonfires. You may add your own colors, change existing ones, or remove colors that aren't needed.
+ash_pile, #ffffff
+coiled_sword, #c69d91
+coiled_sword_fragment, #ffffff
+estus_flask, #e6ffff
+estus_shard, #ffffff
+homeward_bone, #ffffff
+large_titanite_shard, #fefffe
+titanite_chunk, #f5f8f7
+titanite_shard, #ffffff
+titanite_slab, #9b9e9b
+undead_bone_shard, #fffff4

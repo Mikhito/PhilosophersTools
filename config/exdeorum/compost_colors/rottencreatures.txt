@@ -1,0 +1,5 @@
+// Compost colors for rottencreatures. You may add your own colors, change existing ones, or remove colors that aren't needed.
+corrupted_wart, #b8393d
+frozen_rotten_flesh, #8dbed0
+magma_rotten_flesh, #a85b57
+spear, #9a785c

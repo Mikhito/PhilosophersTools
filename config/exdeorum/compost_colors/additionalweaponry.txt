@@ -1,0 +1,5 @@
+// Compost colors for additionalweaponry. You may add your own colors, change existing ones, or remove colors that aren't needed.
+defensive_handle_dummy, #7c7a7a
+defensive_handle_gold_cast, #ffff82
+defensive_handle_red_sand_cast, #ff942f
+defensive_handle_sand_cast, #ffffea

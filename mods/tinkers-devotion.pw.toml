@@ -1,0 +1,13 @@
+name = "Tinkers' Devotion"
+filename = "tinkersdevotion-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "81fe8ae258a29a7578476670545a1d471674c9f1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8159421
+project-id = 1537367

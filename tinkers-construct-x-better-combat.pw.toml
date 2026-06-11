@@ -1,0 +1,13 @@
+name = "Tinker's Construct x Better Combat"
+filename = "TinkersBetterCombat.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c72d9ff5698f0cae9cb475381593af1c929d5599"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7899690
+project-id = 1508558

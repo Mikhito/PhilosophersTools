@@ -1,0 +1,365 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "0",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "1",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "1",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "2",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "2",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "3",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "3",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "4",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "4",
+			"facing": "north"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "0",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "0",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "1",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "1",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "2",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "2",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "3",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "3",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "4",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "4",
+			"facing": "south"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "0",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "0",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "1",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "1",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "2",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "2",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "3",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "3",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "4",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "4",
+			"facing": "west"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "0",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "0",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "1",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "1",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "2",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "2",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "3",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "3",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "true",
+			"function_set": "4",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_structure": "false",
+			"function_set": "4",
+			"facing": "east"
+		},
+		"Name": "dreamtinker:ashen_melt_switch"
+	}
+]

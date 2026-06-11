@@ -1,0 +1,13 @@
+name = "L_Ender 's Cataclysm Reimagined"
+filename = "Cataclysm Reimagined v1.3.5 for Forge.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fe38fa1d18eb59fcce713443d144b4490f8914f7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7606095
+project-id = 1212044

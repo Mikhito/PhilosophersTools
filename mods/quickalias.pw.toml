@@ -1,0 +1,13 @@
+name = "QuickAlias"
+filename = "QuickAlias-Forge-mc1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "44dda0f9678e506b256f4ea1b97badef5e536528"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7305136
+project-id = 1391158

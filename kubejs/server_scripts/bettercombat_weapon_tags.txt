@@ -1,0 +1,185 @@
+// kubejs/server_scripts/bettercombat_weapon_tags.js
+
+ServerEvents.tags('item', event => {
+  function addTags(items, tags) {
+    items.forEach(item => {
+      tags.forEach(tag => event.add(tag, item))
+    })
+  }
+
+  // Sword / broadsword / longsword / katana-like
+  const swords = [
+    // 'modid:item_name',
+    'additionalweaponry:cutlass',
+    'tconstruct:pickaxe',
+    'tconstruct:sword',
+    'tinkers_katanas:katana',
+    'sakuratinker:blade_convergence',
+    'tinkers_advanced:electron_tuner'
+  ]
+
+  // Axe / battleaxe / hatchet-like
+  const axes = [
+    // 'modid:item_name',
+    'tconstruct:hand_axe',
+    'tconstruct:pickadze',
+    'tconstruct:mattock',
+    'tconstruct:broadaxe',
+    'tinkers_thinking:paxel'
+  ]
+
+  // Knife / dagger / short blade-like
+  const daggers = [
+    // 'modid:item_name',
+    'additionalweaponry:butcher_knife',
+    'additionalweaponry:sniffer_claws',
+    'tconstruct:dagger',
+    'tinkers_thinking:knife',
+    'tinkersdelight:*_knife',///SEE about this, all have special names :c
+    'sakuratinker:vampire_knife'
+  ]
+
+  // Spear / pike / lance / staff-like thrusting weapons
+  const spears = [
+    // 'modid:item_name',
+    'tinkers_ingenuity:meteor_spear',
+    'tcompat:glaive',
+    'tconstruct:excavator',
+    'tconstruct:javelin',
+    'tinkers_things:halberd',
+    'tinker_rapier:estoc_tic',
+    'tinker_rapier:rapier_tic',
+    'sakuratinker:swift_sword'
+  ]
+
+  // Greatsword / claymore / cleaver / heavy blade-like
+  const claymores = [
+    // 'modid:item_name',
+    'tconstruct:cleaver',
+    'sakuratinker:great_sword'
+  ]
+
+  // Hammer / mace / club-like
+  const hammers = [
+    // 'modid:item_name',
+    'tconstruct:sledge_hammer',
+    'tconstruct:vein_hammer',
+    'tinkers_thinking:mace'
+  ]
+
+  // Scythe / sickle-like
+  const scythes = [
+    // 'modid:item_name',
+    'tcompat:kama',
+    'tconstruct:schyte'
+  ]
+
+  const shields = [
+    // 'modid:item_name',
+    'tinkersinnovation:round_shield',
+    'tinkersinnovation:heavy_shield',
+    'tconstruct:plate_shield',
+    'tinkers_things:laminar_shield'
+  ]
+
+  const bows = [
+    // 'modid:item_name',
+  ]
+
+  const crossbows = [
+    // 'modid:item_name',
+  ]
+
+  const tridents = [
+    'additionalweaponry:pitchfork',
+    // 'modid:item_name',
+  ]
+  
+  // Add common vanilla/Forge-style tags
+  addTags(swords, [
+    'minecraft:swords',
+    'forge:tools/swords',
+    'forge:weapons',
+    'forge:weapons/swords'
+  ])
+
+  addTags(axes, [
+    'minecraft:axes',
+    'forge:tools/axes',
+    'forge:weapons',
+    'forge:weapons/axes'
+  ])
+
+  addTags(daggers, [
+    'forge:tools/knives',
+    'forge:tools/daggers',
+    'forge:weapons',
+    'forge:weapons/knives',
+    'forge:weapons/daggers'
+  ])
+
+  addTags(spears, [
+    'forge:tools/spears',
+    'forge:tools/lances',
+    'forge:weapons',
+    'forge:weapons/spears',
+    'forge:weapons/lances'
+  ])
+
+  addTags(claymores, [
+    'minecraft:swords',
+    'forge:tools/swords',
+    'forge:tools/claymores',
+    'forge:tools/greatswords',
+    'forge:weapons',
+    'forge:weapons/claymores',
+    'forge:weapons/greatswords'
+  ])
+
+  addTags(hammers, [
+    'forge:tools/hammers',
+    'forge:tools/maces',
+    'forge:weapons',
+    'forge:weapons/hammers',
+    'forge:weapons/maces'
+  ])
+
+  addTags(scythes, [
+    'forge:tools/scythes',
+    'forge:tools/sickles',
+    'forge:weapons',
+    'forge:weapons/scythes',
+    'forge:weapons/sickles'
+  ])
+
+  addTags(shields, [
+    'forge:shields',
+    'forge:tools/shields',
+    'forge:weapons',
+    'forge:weapons/shields',
+    'minecraft:shields'
+  ])
+
+    addTags(bows, [
+    'minecraft:bows',
+    'forge:tools/bows',
+    'forge:weapons',
+    'forge:weapons/bows'
+  ])
+
+  addTags(crossbows, [
+    'minecraft:crossbows',
+    'forge:tools/crossbows',
+    'forge:weapons',
+    'forge:weapons/crossbows'
+  ])
+
+  addTags(tridents, [
+    'minecraft:tridents',
+    'forge:tools/tridents',
+    'forge:weapons',
+    'forge:weapons/tridents',
+    'forge:tools/spears',
+    'forge:weapons/spears'
+  ])
+})

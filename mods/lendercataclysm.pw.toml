@@ -1,0 +1,13 @@
+name = "L_Ender 's Cataclysm"
+filename = "L_Enders_Cataclysm-3.29.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1dfca9580ff495d6a8433be398ecc6967362a624"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8193609
+project-id = 551586

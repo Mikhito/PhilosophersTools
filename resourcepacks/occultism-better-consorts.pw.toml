@@ -1,0 +1,13 @@
+name = "Occultism Better Consorts"
+filename = "BetterConsorts.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5d8245839a866689254d5a67bd30157e9dbd743d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6814461
+project-id = 1314732

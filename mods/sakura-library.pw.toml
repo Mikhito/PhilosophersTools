@@ -1,0 +1,13 @@
+name = "Sakura Library"
+filename = "sakura_library-1.20.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31ac8404ab1a89e18c7e8acb43d8ebf64c3f85f8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8127900
+project-id = 1549695

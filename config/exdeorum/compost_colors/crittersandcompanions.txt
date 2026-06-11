@@ -1,0 +1,18 @@
+// Compost colors for crittersandcompanions. You may add your own colors, change existing ones, or remove colors that aren't needed.
+clam, #68544b
+diamond_dragonfly_armor, #5eebea
+dragonfly_wing, #ffffff
+dumbo_octopus_bucket, #decc9a
+gold_dragonfly_armor, #ffcf48
+grappling_hook, #ffffff
+iron_dragonfly_armor, #f0edf7
+koi_fish, #ffded2
+koi_fish_bucket, #c5bbc5
+pearl, #ffffff
+pearl_necklace_1, #faffff
+pearl_necklace_2, #faffff
+pearl_necklace_3, #faffff
+sea_bunny_bucket, #b2b4bf
+sea_bunny_slime_bottle, #cff5f0
+silk, #e1ddf4
+silk_lead, #f4f1ff

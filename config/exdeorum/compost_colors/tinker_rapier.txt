@@ -1,0 +1,4 @@
+// Compost colors for tinker_rapier. You may add your own colors, change existing ones, or remove colors that aren't needed.
+slender_blade_cast, #ffff7f
+slender_blade_red_sand_cast, #ff9634
+slender_blade_sand_cast, #ffffe1

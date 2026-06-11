@@ -1,0 +1,17 @@
+{
+  "currencies": [
+    {
+      "id": "internal:coins",
+      "labelKey": "Coins",
+      "symbol": "◉",
+      "iconItemId": "minecraft:gold_nugget",
+      "precision": 0,
+      "colorRgb": 15254098,
+      "sortOrder": 0
+    }
+  ],
+  "categories": [],
+  "entries": [],
+  "promotions": [],
+  "editMode": false
+}

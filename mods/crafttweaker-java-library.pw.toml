@@ -1,0 +1,13 @@
+name = "CraftTweaker Java Library"
+filename = "ctjl-1.20.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7f55bbdf4fe98235a150f66278df9cde581d3b4a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5332662
+project-id = 1014597

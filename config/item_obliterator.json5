@@ -1,0 +1,103 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator by ElocinDev
+  // -----------------------------------------------------------
+  //  
+  // How to add items?
+  //   - They are json strings, so you need to separate each
+  //     entry with a comma, except the last
+  //   - If you start an entry with !, it will be treated as a regular expression
+  //     Example: "!minecraft:.*_sword" to disable all swords
+  //  
+  // -----------------------------------------------------------
+  // Do not touch this
+  "configVersion": 2,
+  // -----------------------------------------------------------
+  // Items here will be unusable completely
+  //    Example: minecraft:diamond
+  "blacklisted_items": [
+  // ProjectE gear, including hoes
+  "!projecte:(dm|rm)_(axe|pick|shovel|hoe|sword|shears|hammer)",
+  "!projecte:(dm|rm)_(helmet|chestplate|leggings|boots)",
+  "!projecte:gem_(helmet|chestplate|leggings|boots)",
+  "projecte:rm_katar",
+  "projecte:rm_morning_star",
+
+  // Cataclysm: only Black Steel gear
+  "!cataclysm:black_steel_(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots|targe|shield)",
+
+  // Unusual End: pearlescent gear and template
+  "!unusualend:pearlescent_(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots)",
+  "unusualend:pearlescent_upgrade_smithing_template",
+
+  // Ice and Fire: normal gear paths
+  "!iceandfire:(copper|silver|myrmex_desert|myrmex_jungle|dragonbone)_(sword|pickaxe|axe|shovel|hoe|bow)",
+  "!iceandfire:dragonbone_sword_(fire|ice|lightning)",
+  "!iceandfire:dragonsteel_(fire|ice|lightning)_(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots)",
+  "!iceandfire:armor_.*_(helmet|chestplate|leggings|boots)",
+  "!iceandfire:deathworm_.*_(helmet|chestplate|leggings|boots)",
+
+  // Separate Dragonsteel addon namespace, if it registers its own items
+  "!dragonsteel:.*(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots).*",
+
+  "!l2complements:(shulkerate|poseidite|posedite|eternium|totemic_gold|sculkium)_(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots)",
+  "!nethersdelight:.*machete.*",
+  "!mynethersdelight:.*machete.*",
+  "!deep_aether:.*_(sword|pickaxe|axe|shovel|hoe|helmet|chestplate|leggings|boots)",
+  "tconstruct:necrotic_bone",
+  "bhc:wither_bone",
+
+  // Removed cognition gear
+  "experienceobelisk:cognitive_helmet",
+  "experienceobelisk:cognitive_chestplate",
+  "experienceobelisk:cognitive_leggings",
+  "experienceobelisk:cognitive_boots",
+
+  "experienceobelisk:cognitive_sword",
+  "experienceobelisk:cognitive_pickaxe",
+  "experienceobelisk:cognitive_axe",
+  "experienceobelisk:cognitive_shovel",
+  "experienceobelisk:cognitive_hoe",
+
+  "experienceobelisk:cognitive_bow",
+
+  //Sakura tinker
+  "sakuratinker:revolver",
+  "sakuratinker:tinker_bullet"
+
+  ],
+  // -----------------------------------------------------------
+  // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
+  // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
+  // 	
+  // 	 Example to disable a regeneration potion: Potion:"minecraft:regeneration"
+  // 	
+  // 	 You can also use regular expressions by starting the value with !
+  "blacklisted_nbt": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be right-clicked (Interact)
+  //    Example: minecraft:apple
+  "only_disable_interactions": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will not be able to be used to attack
+  //    Example: minecraft:diamond_sword
+  "only_disable_attacks": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will get their recipes disabled
+  // Keep in mind this already is applied to blacklisted items
+  "only_disable_recipes": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // If true, the mod will use a hashset to handle the blacklisted items
+  // This is a more optimized approach only if you have a lot of items blacklisted (20 or more is recommended)
+  // If you just have a small amount of items blacklisted, keep this false
+  //  
+  // [!] Enabling this will disable all regular expressions
+  // [!] Does not apply to NBT, only item blacklist / interaction / attack
+  "use_hashmap_optimizations": false
+}

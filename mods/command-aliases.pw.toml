@@ -1,0 +1,13 @@
+name = "Command Aliases"
+filename = "commandalias-3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dd2c69a51a41c4392286329d95fab1949d553957"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4667958
+project-id = 395949

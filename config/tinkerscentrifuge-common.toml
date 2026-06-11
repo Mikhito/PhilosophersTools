@@ -1,0 +1,4 @@
+#How many fluid will be detached in one second (Unit: mB)
+#Range: 1 ~ 2000000
+detachSpeed = 900
+

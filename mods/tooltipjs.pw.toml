@@ -1,0 +1,13 @@
+name = "TooltipJS"
+filename = "TooltipJS-2001-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a86bd15a0bfc2beff301abf6611ba41804bf7fc1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7453582
+project-id = 1425080

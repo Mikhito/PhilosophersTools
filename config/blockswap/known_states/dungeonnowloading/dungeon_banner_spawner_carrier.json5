@@ -1,0 +1,390 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_magenta",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_black",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_blue",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_purple",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_green",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "hollow",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "experience_bottle",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "chaos_spawner",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "whimper_lantern",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "garhold_upsidedown",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "skull_of_chaos",
+			"facing": "north"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_magenta",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_black",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_blue",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_purple",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_green",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "hollow",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_carrier",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "experience_bottle",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "chaos_spawner",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "whimper_lantern",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "garhold_upsidedown",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "skull_of_chaos",
+			"facing": "south"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_magenta",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_black",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_blue",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_purple",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_green",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "hollow",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_carrier",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "experience_bottle",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "chaos_spawner",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "whimper_lantern",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "garhold_upsidedown",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "skull_of_chaos",
+			"facing": "west"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_magenta",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_black",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_blue",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_purple",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_green",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "hollow",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "spawner_carrier",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "experience_bottle",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "chaos_spawner",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "whimper_lantern",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "garhold_upsidedown",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"variant": "skull_of_chaos",
+			"facing": "east"
+		},
+		"Name": "dungeonnowloading:dungeon_banner_spawner_carrier"
+	}
+]

@@ -1,0 +1,13 @@
+name = "Better Combat Compat"
+filename = "Better Combat Compat 1.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b5f489fbd661460a68d12b725202951abad5aef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6973028
+project-id = 1320278

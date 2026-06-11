@@ -1,0 +1,8 @@
+// Compost colors for projecttimemaster. You may add your own colors, change existing ones, or remove colors that aren't needed.
+time_watch_mk2, #93a25e
+time_watch_mk3, #36a25e
+time_watch_mk4, #36a2af
+time_watch_mk5, #557faf
+time_watch_mk6, #7336af
+time_watch_mk7, #935b87
+time_watch_mk8, #93365e

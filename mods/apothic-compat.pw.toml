@@ -1,0 +1,13 @@
+name = "Apothic Compat"
+filename = "apothic_compat-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "60bad41e08a345b8d317dedcc15ce69aeaf0fde2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8219986
+project-id = 1516278

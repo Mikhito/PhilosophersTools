@@ -1,0 +1,13 @@
+name = "Chromatic Construct"
+filename = "chromatic_construct-1.4.1+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0d94e596a026d21c1aaba0ed4580ef18ec4c255c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6906033
+project-id = 1045149

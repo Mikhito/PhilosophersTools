@@ -1,0 +1,134 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "activated",
+			"facing": "north"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "victory",
+			"facing": "north"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "charging",
+			"facing": "north"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "idle",
+			"facing": "south"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "activated",
+			"facing": "south"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "victory",
+			"facing": "south"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "charging",
+			"facing": "south"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "idle",
+			"facing": "west"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "activated",
+			"facing": "west"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "victory",
+			"facing": "west"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "charging",
+			"facing": "west"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "idle",
+			"facing": "east"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "activated",
+			"facing": "east"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "victory",
+			"facing": "east"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"state": "charging",
+			"facing": "east"
+		},
+		"Name": "golemdungeons:golem_spawner"
+	}
+]

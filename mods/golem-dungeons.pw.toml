@@ -1,0 +1,13 @@
+name = "Golem Dungeons"
+filename = "golemdungeons-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "25ca5e75f494bc855977a2a8990d2963fea70f94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7914229
+project-id = 1328313

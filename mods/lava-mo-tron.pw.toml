@@ -1,0 +1,13 @@
+name = "Lava-Mo-Tron"
+filename = "lavamotron-3.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9c70ad20b19c916aa0030737f44aed82e16b4c3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4966556
+project-id = 522544

@@ -1,0 +1,13 @@
+name = "EMC Interface"
+filename = "emc-interface-1.20.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "666d6222bcfe28ea8652d78cd6314bb2589facf6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5451173
+project-id = 870289

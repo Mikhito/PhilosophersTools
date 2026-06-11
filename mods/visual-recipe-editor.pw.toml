@@ -1,0 +1,13 @@
+name = "Visual Recipe Editor"
+filename = "visual_recipe_editor-1.3.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8e3ea8e33ad4ca5869802e5fc7cc9ea4c6a186c4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7910239
+project-id = 1375275

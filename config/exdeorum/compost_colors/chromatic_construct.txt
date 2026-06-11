@@ -1,0 +1,6 @@
+// Compost colors for chromatic_construct. You may add your own colors, change existing ones, or remove colors that aren't needed.
+glass_reinforcement, #e6d09a
+hamhide, #ff2d70
+raw_rejuvenite, #e0404e
+rejuvenite_ingot, #f44e57
+rejuvenite_nugget, #d44452

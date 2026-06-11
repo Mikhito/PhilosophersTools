@@ -1,0 +1,13 @@
+name = "CurioEnchantment"
+filename = "curio_enchantment-2001.1.1-fix.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e5337c82c35cdb3c872bb31a070a9193f72a929e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7608049
+project-id = 1218889

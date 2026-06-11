@@ -1,0 +1,13 @@
+name = "Tinkers' Platinum & Tungsten"
+filename = "tinkersplatinumtungsten-1.1.0-universal-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4875b1c790ff207c54b8a69b1c73c11d5b87b392"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7736602
+project-id = 1416902

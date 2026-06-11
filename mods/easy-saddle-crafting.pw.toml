@@ -1,0 +1,13 @@
+name = "Easy Saddle Crafting"
+filename = "easy_sadlle_crafting-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "721d7fea2bc66cf44986cec678fe364bee639daf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6221453
+project-id = 1205913

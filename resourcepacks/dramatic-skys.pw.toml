@@ -1,0 +1,13 @@
+name = "Dramatic Skys"
+filename = "Dramatic Skys Demo 1.5.3.36.4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b9fd3481b036cbe325a26b1dd66a8ba03685de49"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8145817
+project-id = 231821

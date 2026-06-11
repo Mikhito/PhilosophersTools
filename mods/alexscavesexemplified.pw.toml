@@ -1,0 +1,13 @@
+name = "Alexs Caves Exemplified"
+filename = "alexscavesexemplified-2.2-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4d6237605e78173cbae9b239d72b47ba04455e7b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7986932
+project-id = 1214874

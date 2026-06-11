@@ -1,0 +1,2 @@
+// Compost colors for sophisticated_jei_index. You may add your own colors, change existing ones, or remove colors that aren't needed.
+jei_index_upgrade, #f5a88c

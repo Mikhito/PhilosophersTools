@@ -1,0 +1,13 @@
+name = "ApothSB"
+filename = "apothsb-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "27cf6935aeb2e970bf909e1163bb53641ee6b292"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8209861
+project-id = 1512727

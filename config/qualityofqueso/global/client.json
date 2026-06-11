@@ -1,0 +1,146 @@
+{
+  "searching": {
+    "container_searching": true,
+    "inventory_searching": true,
+    "quick_search": "ON",
+    "search_bar_position": "TOP",
+    "search_bar_color": "BLACK",
+    "search_bar_text_color": -12566464,
+    "underline_text": false,
+    "save_search_text": true,
+    "search_transportables": true
+  },
+  "management": {
+    "transferring": "BUTTON_OR_KEY",
+    "filtering": false,
+    "quick_drop": "KEY_ONLY",
+    "singular_moving": true,
+    "drag_sorting": true,
+    "drag_moving": true,
+    "swapping": "OFF",
+    "layout": "HORIZONTAL",
+    "trade_all": false,
+    "craft_all": false,
+    "play_sounds": true,
+    "include_hotbar": true,
+    "move_matching_items": false,
+    "fill_stacks": false,
+    "always_quick_move": false,
+    "save_excluded_slots": false
+  },
+  "sorting": {
+    "sorting_enabled": "BUTTON_OR_KEY",
+    "use_global_sorting_mode": false,
+    "current_sorting_mode": "ALPHABETICAL",
+    "global_sorting_mode": "ALPHABETICALLY",
+    "default_sorting_mode": "ALPHABETICALLY"
+  },
+  "locked_slots": {
+    "enable_locked_slots": true,
+    "hard_lock_slots": false,
+    "show_lock": "SCREEN_ONLY",
+    "lock_sound": true,
+    "prevent_dropping": true,
+    "locked_slot_color": 1721803007
+  },
+  "button_display_options": {
+    "display_include_hotbar": "ALWAYS",
+    "display_move_matching_items": "ALWAYS",
+    "display_search_transportables": true,
+    "display_always_quick_move": false,
+    "display_fill_stacks": false,
+    "display_trade_all": true,
+    "display_craft_all": false
+  },
+  "hud": {
+    "armor_status": "ON_UPDATE",
+    "armor_hotbar": true,
+    "empty_slots": true,
+    "highlight_armor": false,
+    "colored_highlighting": false,
+    "warning_indicators": false,
+    "display_time": 4.0,
+    "animations": true,
+    "animation_time": 1.5
+  },
+  "item_counter": {
+    "enable_item_counter": "STACKS",
+    "display_on_throw": true,
+    "display_on_pickup": true,
+    "display_total_with_stacks": false,
+    "arrow_counter": true,
+    "count_all_arrows": true,
+    "only_show_arrow_counter": false,
+    "always_show_arrow_counter": false,
+    "only_count_matching_items": false,
+    "count_containers": true,
+    "count_ender_chest": false
+  },
+  "elytra_alarm": {
+    "enable_elytra_alarm": "ON",
+    "min_fall_distance": 20,
+    "sound_delay_ticks": 1,
+    "blacklisted_items": [
+      "minecraft:mace",
+      "minecraft:wind_charge",
+      "minecraft:ender_pearl",
+      "minecraft:water_bucket",
+      "minecraft:powder_snow_bucket"
+    ]
+  },
+  "misc": {
+    "mob_hit_ding": true,
+    "min_mob_hit_ding_distance": 15,
+    "quick_gui_exit": true,
+    "quick_equip": true,
+    "armor_ding": true,
+    "enchantment_helper": true,
+    "anti_rage_quit": false,
+    "force_anti_rage_quit": false,
+    "red_armor_tint": false,
+    "fortnite_battle_pass": false,
+    "item_frame_search_glow_duration": 0,
+    "item_frame_search_radius": 150
+  },
+  "visual_time": {
+    "override_client_time": false,
+    "visual_time": 0,
+    "visual_time_speed": 0,
+    "match_with_irl_time": false
+  },
+  "fog": {
+    "all_fog": true,
+    "overworld_fog": true,
+    "overworld_fog_intensity": 100,
+    "nether_fog": true,
+    "nether_fog_intensity": 100
+  },
+  "fov_effects": {
+    "sprinting": 100,
+    "flying": true,
+    "potion_effects": "DEFAULT",
+    "bows": "DEFAULT",
+    "fluids": false
+  },
+  "debug_huds": {
+    "in_game_time": false,
+    "real_life_time": false,
+    "date": false,
+    "simple_coordinates": false,
+    "accurate_facing": false,
+    "fastest_flight": false
+  },
+  "accessibility": {
+    "enable_mod": true,
+    "tooltips": "DEFAULT",
+    "prevent_e_from_typing": true,
+    "auto_close_recipe_book": true,
+    "search_inventory": true,
+    "darker_overlay": false,
+    "perpendicular_quick_moving": false,
+    "ignore_fabric_tags": false,
+    "dark_disc": false,
+    "e_chest_button": "QOQ_MENU",
+    "widget_theme": "VANILLA"
+  }
+}

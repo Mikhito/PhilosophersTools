@@ -1,0 +1,13 @@
+name = "JEI Hover Search"
+filename = "jei_hover_search-1.20.1-1.0.0-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7c5c4027112823e7cfdc4c56a3e82fde3c988c94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6885767
+project-id = 1326695

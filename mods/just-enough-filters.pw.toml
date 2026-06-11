@@ -1,0 +1,13 @@
+name = "Just Enough Filters (JEF)"
+filename = "justenoughfilters-forge-2.2.0+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cde5479b854391df416f8ea0cc65af5fca61524c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8208311
+project-id = 1419713
